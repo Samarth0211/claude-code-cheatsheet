@@ -1,5 +1,8 @@
 # Claude Secret Codes — 100 Prompt Shortcuts
 
+[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-code-cheatsheet?style=social)](https://github.com/Samarth0211/claude-code-cheatsheet) [![Claude Skills Hub](https://img.shields.io/badge/clskills.in-2%2C300%2B%20skills-6366f1)](https://clskills.in)
+
+
 100 prompt shortcuts that change how Claude responds. Type any code at the start of your message.
 
 > **Interactive searchable version with copy-to-clipboard: [clskills.in/prompts](https://clskills.in/prompts)**
@@ -181,3 +184,10 @@ Works with Claude.ai, Claude Code, and the Claude API.
 ---
 
 Made by [Samarth Bhamare](https://github.com/Samarth0211) | [Claude Skills Hub](https://clskills.in)
+
+---
+
+If this was useful, please star this repo and share it:
+
+[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-code-cheatsheet?style=social)](https://github.com/Samarth0211/claude-code-cheatsheet)
+[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-skills-hub?style=social&label=Main%20Repo)](https://github.com/Samarth0211/claude-skills-hub)
