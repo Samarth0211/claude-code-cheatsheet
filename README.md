@@ -1,11 +1,11 @@
 # Claude Secret Codes — 100 Prompt Shortcuts
 
-[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-code-cheatsheet?style=social)](https://github.com/Samarth0211/claude-code-cheatsheet) [![Claude Skills Hub](https://img.shields.io/badge/clskills.in-2%2C300%2B%20skills-6366f1)](https://clskills.in)
+[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-code-cheatsheet?style=social)](https://github.com/Samarth0211/claude-code-cheatsheet) [![Claude Skills Hub](https://img.shields.io/badge/clskillshub.com-2%2C400%20skills-6366f1)](https://clskillshub.com)
 
 
 100 prompt shortcuts that change how Claude responds. Type any code at the start of your message.
 
-> **Interactive searchable version with copy-to-clipboard: [clskills.in/prompts](https://clskills.in/prompts)**
+> **Interactive searchable version with copy-to-clipboard: [clskillshub.com/prompts](https://clskillshub.com/prompts)**
 
 ## Writing & Style
 
@@ -175,15 +175,13 @@ Works with Claude.ai, Claude Code, and the Claude API.
 
 ---
 
-**Full interactive searchable version:** [clskills.in/prompts](https://clskills.in/prompts)
+**Full interactive searchable version:** [clskillshub.com/prompts](https://clskillshub.com/prompts)
 
-**2,300+ Claude Code skills:** [clskills.in](https://clskills.in)
-
-**10 autonomous AI agents:** [clskills.in/agents](https://clskills.in/agents)
+**2,400 Claude Code skills:** [clskillshub.com](https://clskillshub.com)
 
 ---
 
-Made by [Samarth Bhamare](https://github.com/Samarth0211) | [Claude Skills Hub](https://clskills.in)
+Made by [Samarth Bhamare](https://github.com/Samarth0211) | [Claude Skills Hub](https://clskillshub.com)
 
 ---
 
